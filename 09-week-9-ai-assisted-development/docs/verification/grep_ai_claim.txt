@@ -1,0 +1,21 @@
+﻿# Bukti grep 1: klaim API dari output awal AI
+# Klaim yang diperiksa: notesController.searchFuzzy(query) dan noteRepository.searchByTitle(query)
+# Perintah: Select-String pada seluruh lib -Pattern "searchFuzzy|searchByTitle|notesController"
+
+(NOL HASIL) - method fiktif tidak ada di codebase
+
+# Bukti grep 2: widget/pages tidak memanggil database atau repository langsung
+# Perintah: Select-String pada lib/features/notes/presentation/pages + widgets
+# Pola: import sqflite | NotesLocalDataSource( | NoteRepositoryImpl( | openAppDb | noteRepositoryProvider
+
+(NOL HASIL) - widget hanya berbicara dengan provider/use case
+
+# Bukti grep 3: domain SearchNotes murni Dart (tanpa Flutter/Dio/SQLite)
+# Perintah: Select-String pada lib/features/notes/domain -Pattern "package:flutter|package:dio|package:sqflite"
+
+(NOL HASIL) - domain steril
+
+# Bukti grep 4: pencarian di SQLite yang diusulkan AI tidak ada di kontrak
+# Perintah: Select-String -CaseSensitive pada lib -Pattern "\.searchNotes\(|searchByTitle|\bLIKE\b"
+
+(NOL HASIL) - kontrak repository tidak memiliki method pencarian SQL
