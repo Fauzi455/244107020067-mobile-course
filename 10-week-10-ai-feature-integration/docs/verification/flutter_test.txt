@@ -1,0 +1,3 @@
+00:06 +70: C:/244107020067-mobile-course/10-week-10-ai-feature-integration/test/sync_notes_test.dart: mode offline menolak tanpa menyentuh server
+00:06 +71: C:/244107020067-mobile-course/10-week-10-ai-feature-integration/test/sync_notes_test.dart: upload gagal -> catatan tetap kotor (tidak hilang dari antrean)
+00:06 +72: All tests passed!
