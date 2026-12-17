@@ -1,0 +1,8 @@
+01_baseline_frame.png 780x1560
+02_after_frame.png 780x1560
+03_perbandingan_metrics.png 780x1560
+04_halaman_catatan.png 780x1560
+05_halaman_posts.png 780x1560
+06_chat_asisten.png 780x1560
+after-profile.png 780x1560
+before-profile.png 780x1560

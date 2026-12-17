@@ -1,0 +1,33 @@
+Memory probe Week 11 (tool/memory_probe.js)
+Build: flutter build web --release
+Viewport: 390x780 (DPR 2), Chrome headless
+Skenario: 5 siklus Catatan -> Posts -> Catatan, GC paksa sebelum baca heap
+Metrik: performance.memory.usedJSHeapSize (proksi heap JS/Dart-to-JS)
+
+RUN 1
+  siklus 0: 23.35 MB
+  siklus 1: 24.30 MB
+  siklus 2: 24.73 MB
+  siklus 3: 24.86 MB
+  siklus 4: 24.97 MB
+  siklus 5: 25.16 MB
+  delta = +1.81 MB (+7.8%)
+
+RUN 2
+  siklus 0: 23.28 MB
+  siklus 1: 24.27 MB
+  siklus 2: 24.67 MB
+  siklus 3: 24.80 MB
+  siklus 4: 24.93 MB
+  siklus 5: 25.11 MB
+  delta = +1.82 MB (+7.8%)
+
+Interpretasi:
+- Kenaikan terbesar pada siklus pertama (warm-up cache provider).
+- Setelah itu pertumbuhan melandai (~0.13-0.21 MB per siklus), bukan linear.
+- Tidak ditemukan pola kebocoran objek per navigasi.
+- Controller/listener yang dibuat manual sudah di-dispose (lihat
+  CachedPostsPage, PerformancePage, NotesSearchField, FrameTimingRecorder).
+
+Batasan: performance.memory mengukur heap JS, bukan heap native Android/iOS.
+Untuk bukti perangkat, ulangi di DevTools tab Memory dengan heap snapshot.

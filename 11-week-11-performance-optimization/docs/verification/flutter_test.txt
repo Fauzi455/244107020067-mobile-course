@@ -1,0 +1,86 @@
+00:00 +0: loading C:/244107020067-mobile-course/11-week-11-performance-optimization/test/ask_assistant_test.dart
+00:00 +0: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/ask_assistant_test.dart: AskAssistant pertanyaan kosong ditolak tanpa memanggil repository
+00:00 +1: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/ask_assistant_test.dart: AskAssistant data pribadi disamarkan? ditolak sebelum repository
+00:00 +2: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/ask_assistant_test.dart: AskAssistant pertanyaan valid diteruskan ke repository
+00:00 +3: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/ask_assistant_test.dart: AskAssistant kegagalan dari repository diteruskan
+00:00 +4: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_cache_test.dart: AssistantCache jawaban tersimpan bisa dibaca kembali
+00:00 +5: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_cache_test.dart: AssistantCache pencarian cache tidak membedakan huruf besar kecil
+00:00 +6: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_cache_test.dart: AssistantCache prompt berbeda tidak menemukan cache
+00:00 +7: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_cache_test.dart: AssistantCache clear menghapus seluruh entri cache
+00:00 +8: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_cache_test.dart: AssistantCache kapasitas dibatasi (LRU sederhana)
+00:00 +9: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_quota_test.dart: AssistantQuota consume mengurangi remaining
+00:00 +10: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_quota_test.dart: AssistantQuota consume gagal setelah habis
+00:00 +11: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/assistant_quota_test.dart: AssistantQuota reset mengembalikan kuota
+00:00 +12: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/build_assistant_prompt_test.dart: BuildAssistantPrompt system prompt tetap dan bukan dari input pengguna
+00:00 +13: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/build_assistant_prompt_test.dart: BuildAssistantPrompt pertanyaan terbaru ditambahkan sebagai turn user terakhir
+00:00 +14: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/build_assistant_prompt_test.dart: BuildAssistantPrompt riwayat dibatasi maxHistory
+00:00 +15: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/build_assistant_prompt_test.dart: BuildAssistantPrompt role riwayat asisten dipetakan ke model
+00:01 +16: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/cache_freshness_test.dart: cache tanpa timestamp dianggap basi
+00:01 +17: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/cache_freshness_test.dart: cache berumur 1 menit masih segar
+00:01 +18: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/cache_freshness_test.dart: cache berumur 6 menit dianggap basi
+00:01 +19: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/cache_freshness_test.dart: timestamp tepat di batas TTL dianggap basi
+00:01 +20: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/cache_freshness_test.dart: timestamp masa depan dianggap basi (jam mundur)
+00:01 +21: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/cache_freshness_test.dart: TTL dapat diubah untuk pengujian
+00:01 +22: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: formatDateTime menghasilkan tanggal Indonesia + jam
+00:01 +23: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: formatDateTime bulan Januari dan Desember benar
+00:01 +24: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: formatDateTime formatDateTimeWithSeconds menambahkan detik
+00:01 +25: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: formatRelative kurang dari satu menit -> baru saja
+00:01 +26: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: formatRelative menit, jam, dan hari
+00:01 +27: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: parseNoteId angka valid dikembalikan apa adanya
+00:01 +28: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: parseNoteId null / kosong / bukan angka -> 0
+00:01 +29: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: parseIsoDate ISO valid diparse
+00:01 +30: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/format_test.dart: parseIsoDate kosong / invalid -> null
+00:01 +31: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/frame_timing_test.dart: FrameStats sampel kosong menghasilkan statistik nol
+00:01 +32: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/frame_timing_test.dart: FrameStats rata-rata build, raster, dan total dihitung
+00:01 +33: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/frame_timing_test.dart: FrameStats jank menghitung frame di atas 16.67 ms
+00:01 +34: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/frame_timing_test.dart: FrameStats p90 memakai sampel total terurut
+00:01 +35: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/get_notes_test.dart: GetNotes meneruskan daftar dari repository
+00:01 +36: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/get_notes_test.dart: GetNotes meneruskan failure tanpa melempar
+00:01 +37: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/get_notes_test.dart: GetNotes tidak pernah menyentuh database sungguhan
+00:02 +38: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/local_assistant_datasource_test.dart: pertanyaan Clean Architecture dijawab dari aturan lokal
+00:02 +39: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/local_assistant_datasource_test.dart: pencocokan tidak membedakan huruf besar kecil
+00:02 +40: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/local_assistant_datasource_test.dart: pertanyaan tidak dikenal memakai fallback default
+00:02 +41: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/local_assistant_datasource_test.dart: salam dijawab ramah
+00:03 +42: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +43: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +44: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +45: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +46: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +47: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +48: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +49: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +50: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +51: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:03 +52: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/notes_search_empty_test.dart: menampilkan query dan pesan tidak ada hasil
+00:04 +53: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: menampilkan judul, isi, dan tanpa badge saat sudah sinkron
+00:04 +54: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: menampilkan judul, isi, dan tanpa badge saat sudah sinkron
+00:04 +55: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: menampilkan judul, isi, dan tanpa badge saat sudah sinkron
+00:04 +56: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: menampilkan judul, isi, dan tanpa badge saat sudah sinkron
+00:04 +57: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: menampilkan judul, isi, dan tanpa badge saat sudah sinkron
+00:04 +58: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: menampilkan judul, isi, dan tanpa badge saat sudah sinkron
+00:04 +59: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: menampilkan badge saat dirty
+00:05 +60: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/note_tile_test.dart: memanggil onTap saat diketuk
+00:06 +61: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/post_repository_impl_test.dart: cachedPosts mengembalikan isi cache sebagai entity
+00:06 +62: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/post_repository_impl_test.dart: refresh sukses -> hasil jaringan disimpan ke cache
+00:06 +63: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/post_repository_impl_test.dart: refresh gagal -> NetworkFailure, cache lama tidak dirusak
+00:06 +64: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/post_repository_impl_test.dart: page mengambil offset berikutnya tanpa menimpa cache
+00:06 +65: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/post_repository_impl_test.dart: lastCachedAt diteruskan dari cache
+00:06 +66: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle query kosong mengembalikan semua catatan
+00:06 +67: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle query hanya spasi diperlakukan sebagai kosong
+00:06 +68: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle filter abaikan huruf besar/kecil
+00:06 +69: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle cocok pada sebagian judul dan mempertahankan urutan masukan
+00:06 +70: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle query tak cocok mengembalikan daftar kosong
+00:06 +71: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle spasi di awal/akhir query tidak mengubah hasil
+00:06 +72: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle use case hanya membaca judul, bukan isi catatan
+00:06 +73: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/search_notes_test.dart: filterNotesByTitle daftar masukan tidak dimutasi
+00:06 +74: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sensitive_data_guard_test.dart: detectSensitiveData NIK 16 digit terdeteksi
+00:06 +75: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sensitive_data_guard_test.dart: detectSensitiveData nomor HP berawalan 08 terdeteksi
+00:06 +76: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sensitive_data_guard_test.dart: detectSensitiveData email terdeteksi
+00:06 +77: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sensitive_data_guard_test.dart: detectSensitiveData password/PIN/OTP terdeteksi
+00:06 +78: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sensitive_data_guard_test.dart: detectSensitiveData teks tanpa data pribadi tidak terdeteksi
+00:06 +79: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sensitive_data_guard_test.dart: detectSensitiveData beberapa data sekaligus: NIK diprioritaskan pertama
+00:06 +80: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sync_notes_test.dart: tidak melakukan apa-apa bila tidak ada catatan kotor
+00:06 +81: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sync_notes_test.dart: menandai bersih setelah upload sukses
+00:06 +82: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sync_notes_test.dart: mode offline menolak tanpa menyentuh server
+00:06 +83: C:/244107020067-mobile-course/11-week-11-performance-optimization/test/sync_notes_test.dart: upload gagal -> catatan tetap kotor (tidak hilang dari antrean)
+00:06 +84: All tests passed!
