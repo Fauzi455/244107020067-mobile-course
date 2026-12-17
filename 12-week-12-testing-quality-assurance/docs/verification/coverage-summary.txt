@@ -1,0 +1,22 @@
+$ flutter test --coverage
+00:25 +56: All tests passed!
+
+Ringkasan dari coverage/lcov.info
+Total baris dieksekusi : 404/412
+Persentase             : 98.06%
+Berkas di lib/         : 13
+
+Rincian per berkas (urut dari terendah):
+  60.0%    3/5    lib\core\task_failure.dart
+  96.9%  127/131  lib\presentation\pages\tasks_page.dart
+  98.1%   52/53   lib\presentation\widgets\task_tile.dart
+  98.3%   58/59   lib\presentation\widgets\add_task_dialog.dart
+ 100.0%    5/5    lib\core\task_title.dart
+ 100.0%   23/23   lib\domain\entities\task.dart
+ 100.0%   12/12   lib\domain\usecases\add_task.dart
+ 100.0%   54/54   lib\presentation\controllers\tasks_controller.dart
+ 100.0%    2/2    lib\domain\usecases\delete_task.dart
+ 100.0%    2/2    lib\domain\usecases\get_tasks.dart
+ 100.0%    4/4    lib\domain\usecases\toggle_task.dart
+ 100.0%   24/24   lib\app.dart
+ 100.0%   38/38   lib\presentation\widgets\task_summary_card.dart

@@ -1,0 +1,3 @@
+﻿$ dart format --output=none --set-exit-if-changed lib test integration_test
+Formatted 26 files (0 changed) in 0.21 seconds.
+

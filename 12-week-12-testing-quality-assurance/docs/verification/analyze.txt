@@ -1,0 +1,4 @@
+﻿$ flutter analyze
+Analyzing 12-week-12-testing-quality-assurance...               
+No issues found! (ran in 4.5s)
+

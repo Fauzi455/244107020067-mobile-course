@@ -1,0 +1,66 @@
+﻿$ flutter test
+00:00 +0: loading C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart
+00:00 +0: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: validateTaskTitle menerima judul yang berisi teks
+00:00 +1: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: validateTaskTitle menolak teks kosong
+00:00 +2: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: validateTaskTitle menolak teks yang hanya berisi spasi
+00:00 +3: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: validateTaskTitle menolak teks yang hanya berisi tab dan baris baru
+00:00 +4: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: validateTaskTitle menerima judul tepat pada batas panjang
+00:00 +5: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: validateTaskTitle menolak judul satu karakter melebihi batas
+00:00 +6: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: validateTaskTitle mengabaikan spasi tepi saat menghitung panjang
+00:00 +7: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: isValidTaskTitle true untuk judul berisi teks
+00:00 +8: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: isValidTaskTitle false untuk string kosong
+00:00 +9: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/core/task_title_test.dart: isValidTaskTitle false untuk spasi saja
+00:00 +10: loading C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/add_task_test.dart
+00:01 +10: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/add_task_test.dart: AddTask memangkas spasi tepi lalu menyimpan tugas
+00:01 +11: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/add_task_test.dart: AddTask menolak judul kosong tanpa menyentuh repository
+00:01 +12: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/add_task_test.dart: AddTask menolak judul yang hanya berisi spasi
+00:01 +13: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/add_task_test.dart: AddTask menolak judul yang melebihi 60 karakter
+00:01 +14: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/add_task_test.dart: AddTask menolak judul duplikat tanpa membedakan huruf besar/kecil
+00:01 +15: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/add_task_test.dart: AddTask meneruskan kegagalan penyimpanan dari repository
+00:01 +16: loading C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart
+00:02 +16: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart: Task copyWith hanya mengganti field yang diminta
+00:02 +17: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart: Task copyWith dapat mengganti judul dan kategori sekaligus
+00:02 +18: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart: Task dua tugas dengan nilai sama dianggap sama
+00:02 +19: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart: Task status selesai yang berbeda membuat tugas tidak sama
+00:02 +20: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart: Task fromLabel membaca label tanpa membedakan huruf besar/kecil
+00:02 +21: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart: Task fromLabel jatuh ke kuliah untuk label yang tidak dikenal
+00:02 +22: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/domain/task_test.dart: Task toString memuat id dan judul
+00:02 +23: loading C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/add_task_dialog_test.dart
+00:03 +23: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/add_task_dialog_test.dart: menampilkan pesan validasi saat judul kosong
+00:05 +24: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/add_task_dialog_test.dart: mengirim judul dan kategori lalu menutup dialog
+00:06 +25: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/add_task_dialog_test.dart: menampilkan pesan kesalahan dari onSubmit tanpa menutup dialog
+00:06 +26: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/add_task_dialog_test.dart: menonaktifkan tombol selama penyimpanan berlangsung
+00:07 +27: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/add_task_dialog_test.dart: tombol batal menutup dialog tanpa menyimpan
+00:07 +28: loading C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart
+00:08 +28: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: load memulai dengan state loading lalu mengisi daftar
+00:08 +29: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: load menyimpan pesan error bila repository gagal
+00:08 +30: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: load dapat pulih setelah error saat dimuat ulang
+00:08 +31: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: add menambahkan tugas valid ke akhir daftar
+00:08 +32: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: add mengembalikan pesan validasi dan tidak mengubah daftar
+00:08 +33: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: add mengembalikan pesan duplikat tanpa menambah tugas
+00:08 +34: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: add mengembalikan pesan umum saat penyimpanan gagal
+00:08 +35: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: toggle membalik status dan memperbarui hitungan selesai
+00:08 +36: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: toggle mengembalikan false dan mempertahankan state saat gagal
+00:08 +37: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: remove menghapus tugas dari daftar dan repository
+00:08 +38: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: remove mengembalikan false saat penghapusan gagal
+00:08 +39: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: setFilter menyaring tugas aktif dan selesai
+00:08 +40: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_controller_test.dart: setFilter tidak memberi notifikasi bila filter sama
+00:08 +41: loading C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart
+00:09 +41: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menampilkan judul halaman, progres, dan daftar tugas
+00:11 +42: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menampilkan empty state saat papan kosong
+00:11 +43: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menampilkan indikator loading selama data dimuat
+00:11 +44: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menampilkan error lalu memuat ulang lewat tombol coba lagi
+00:12 +45: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menambah tugas valid lewat dialog
+00:13 +46: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menolak judul kosong tanpa memanggil repository
+00:13 +47: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menampilkan pesan duplikat di dalam dialog
+00:14 +48: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menyaring tugas selesai dan aktif lewat segmented button
+00:14 +49: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage mencentang tugas memperbarui progres
+00:14 +50: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menghapus tugas lewat tombol hapus
+00:14 +51: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/tasks_page_test.dart: TasksPage menyimpan kategori yang dipilih pada dialog
+00:15 +52: loading C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/task_tile_test.dart
+00:16 +52: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/task_tile_test.dart: menampilkan judul, kategori, dan penanda selesai
+00:17 +53: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/task_tile_test.dart: tugas aktif tidak dicoret dan checkbox bernilai false
+00:17 +54: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/task_tile_test.dart: menekan checkbox memanggil onToggle
+00:17 +55: C:/244107020067-mobile-course/12-week-12-testing-quality-assurance/test/presentation/task_tile_test.dart: menekan tombol hapus memanggil onDelete
+00:18 +56: All tests passed!
+

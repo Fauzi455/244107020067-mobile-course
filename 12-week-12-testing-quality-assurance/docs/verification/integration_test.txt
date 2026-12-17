@@ -1,0 +1,38 @@
+﻿$ flutter devices
+Found 3 connected devices:
+  Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.26200.10075]
+  Chrome (web)      • chrome  • web-javascript • Google Chrome 158.0.8127.37
+  Edge (web)        • edge  • web-javascript • Microsoft Edge 158.0.4370.45
+
+$ flutter emulators
+No emulators available.
+
+To create an emulator, run `flutter emulators --create --name xyz`.
+
+You can find more information on managing emulators at the links below:
+  https://developer.android.com/studio/run/managing-avds
+  https://developer.android.com/studio/command-line/avdmanager
+
+$ flutter test integration_test/app_test.dart -d chrome
+Web devices are not supported for integration tests yet.
+
+$ flutter test integration_test/app_test.dart -d windows
+Failed to load ".../integration_test/app_test.dart": No Windows desktop project
+configured. See https://flutter.dev/to/add-desktop-support to learn about adding
+Windows support to a project.
+
+$ flutter test integration_test/app_test.dart -d emulator-5554
+No supported devices found with name or id matching 'emulator-5554'.
+The following devices were found:
+Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.26200.10075]
+Chrome (web)      • chrome  • web-javascript • Google Chrome 158.0.8127.37
+Edge (web)        • edge  • web-javascript • Microsoft Edge 158.0.4370.45
+flutter : No devices are connected. Ensure that `flutter doctor` shows at least one connected device
+
+# Kesimpulan lingkungan
+Mesin ini tidak memiliki emulator Android (flutter emulators kosong), Chrome tidak
+mendukung integration_test lewat `flutter test`, dan Visual Studio untuk target
+Windows tidak terpasang. Berkas integration_test/app_test.dart tetap disiapkan
+dan dijalankan dengan perintah modul:
+  flutter test integration_test/app_test.dart -d <device_id>
+Alur yang sama juga dikunci oleh widget test di test/presentation/tasks_page_test.dart.
