@@ -1,0 +1,4 @@
+$ dart format --output=none --set-exit-if-changed lib test tool
+Formatted 32 files (0 changed) in 0.34 seconds.
+
+Exit code: 0

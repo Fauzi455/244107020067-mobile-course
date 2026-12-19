@@ -1,0 +1,16 @@
+Berkas simbol hasil --split-debug-info=build/symbols
+
+app.android-arm.symbols
+  Ukuran : 1,460,256 byte
+  SHA-256: 1752518B8BA1369A89E1A8C0909062BDB2445AAC8A5EDDB927577FDF93D67F4D
+app.android-arm64.symbols
+  Ukuran : 1,729,760 byte
+  SHA-256: 26CC98D0684F26F45578CE883A7519E2FF191A496AE2EDB35A409301842ED13E
+app.android-x64.symbols
+  Ukuran : 1,729,336 byte
+  SHA-256: 17C0C428EC9783076E3954F0082B3EBF44F487BA45565D480998EF8E4AEEA4CE
+
+Total berkas simbol: 3 (4,919,352 byte)
+Disimpan di build/symbols/ yang di-ignore .gitignore (build/symbols/).
+Tidak ada berkas .symbols di dalam APK (lihat artifacts.txt).
+Gunakan: flutter symbolize -i <stacktrace.txt> -d build/symbols/app.android-arm64.symbols

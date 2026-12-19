@@ -1,0 +1,37 @@
+$ dart run tool/security_probe.dart
+Probe keamanan statis - Amanah (Week 15)
+Sumber: tool/security_probe.dart
+Tidak menggantikan pengujian dinamis di perangkat.
+
+[LULUS] H-01 Backup dinonaktifkan di manifest
+        allowBackup=false dan fullBackupContent=false ada di android/app/src/main/AndroidManifest.xml
+[LULUS] H-02 Aturan ekstraksi data Android 12+ memblokir backup dan transfer
+        data_extraction_rules.xml memuat exclude untuk cloud-backup dan device-transfer
+[LULUS] H-03 Cleartext HTTP ditolak di manifest dan network security config
+        usesCleartextTraffic=false, base-config dan domain-config menolak cleartext
+[LULUS] H-04 Hanya CA sistem yang dipercaya; tidak ada user CA atau debug-overrides
+        trust-anchors hanya system; tidak ada debug-overrides
+[LULUS] H-05 Izin Android minimal (hanya INTERNET)
+        1 uses-permission (INTERNET); 1 komponen exported (activity launcher)
+[LULUS] H-06 MainActivity.kt memasang dan melepas FLAG_SECURE lewat MethodChannel
+        addFlags/clearFlags FLAG_SECURE + channel id.polinema.jti.amanah/security
+[LULUS] H-07 Nama channel di Dart sama dengan implementasi native
+        lib/core/screen_guard.dart memakai channel yang sama dengan MainActivity.kt
+[LULUS] H-08 Secure storage terpasang dan tidak ada SharedPreferences
+        flutter_secure_storage ^11.2.0, namespace amanah_vault, tanpa paket shared_preferences
+[LULUS] H-09 Tidak ada print/debugPrint atau logging mentah di lib/
+        0 pemanggilan print/debugPrint di 20 berkas Dart lib/
+[LULUS] H-10 Log sistem hanya lewat SafeLog yang meredaksi dan hanya saat kDebugMode
+        dart:developer hanya diimpor safe_log.dart dan dijaga kDebugMode
+[LULUS] H-11 AppConfig menolak HTTP dan kredensial di URL
+        HTTPS wajib, userinfo/query/fragmen ditolak, bawaan domain .test
+[LULUS] H-12 .gitignore menutup keystore, rahasia, konfigurasi cloud, dan simbol
+        pola keystore, key.properties, google-services.json, .env, simbol ada di .gitignore
+[LULUS] H-13 Tidak ada berkas rahasia/keystore/konfigurasi cloud di repositori
+        0 berkas terlarang di luar folder build/.dart_tool/node_modules
+[LULUS] H-14 Versi rilis dan dependency terkunci
+        version 1.0.0+1, pubspec.lock ada, flutter_secure_storage ^11.2.0
+
+Ringkasan: 14/14 kontrol lulus
+
+Exit code: 0

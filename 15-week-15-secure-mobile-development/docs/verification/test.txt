@@ -1,0 +1,81 @@
+$ flutter test --coverage --reporter expanded
+00:00 +0: loading C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart
+00:00 +0: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig menerima URL HTTPS dan memangkas spasi
+00:00 +1: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig menerima URL HTTPS dan memangkas spasi
+00:00 +2: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_console_controller_test.dart: LogConsoleController loadSample memuat contoh mentah tanpa menyimpan ke buffer
+00:00 +3: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig menolak HTTP polos
+00:00 +4: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_console_controller_test.dart: LogConsoleController redactSample menghasilkan sembilan penyamaran dan satu audit aman
+00:00 +5: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_console_controller_test.dart: LogConsoleController redactSample menghasilkan sembilan penyamaran dan satu audit aman
+00:00 +6: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig menolak URL tanpa host
+00:00 +7: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_console_controller_test.dart: LogConsoleController clear mengosongkan hasil dan buffer
+00:00 +8: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig menolak kredensial yang tertanam di URL
+00:00 +9: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig menolak query dan fragmen pada URL konfigurasi
+00:00 +10: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig menolak environment kosong
+00:00 +11: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/app_config_test.dart: AppConfig nilai bawaan fromEnvironment memakai HTTPS dan domain contoh
+00:00 +12: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor mendaftarkan sembilan pola
+00:00 +13: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor menyamarkan JWT utuh
+00:00 +14: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor menyamarkan Bearer dan Basic auth
+00:00 +15: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor menyamarkan email, NIK, dan nomor telepon
+00:00 +16: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor menyamarkan ID heksadesimal panjang tanpa merusak teks lain
+00:00 +17: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor menyamarkan parameter URL bertanda tangan
+00:00 +18: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor menyamarkan assignment token, password, dan api key
+00:00 +19: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor menyamarkan blok private key multi-baris
+00:00 +20: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor teks biasa tidak diubah dan dihitung nol
+00:00 +21: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor contoh log sintetis menghasilkan sembilan penyamaran
+00:00 +22: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/log_redactor_test.dart: LogRedactor idempoten: hasil redaksi tidak berubah saat diredaksi ulang
+00:01 +23: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/safe_log_test.dart: SafeLog meredaksi pesan sebelum disimpan dan menghitung penyamaran
+00:01 +24: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/safe_log_test.dart: SafeLog entri terbaru berada di urutan pertama
+00:01 +25: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/safe_log_test.dart: SafeLog pesan biasa disimpan apa adanya dengan nol penyamaran
+00:01 +26: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/safe_log_test.dart: SafeLog clear mengosongkan buffer dan daftar entri tidak bisa diubah
+00:01 +27: loading C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart
+00:03 +27: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: AndroidScreenGuard memakai nama channel yang sama dengan MainActivity.kt
+00:03 +28: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: AndroidScreenGuard enable dan disable memanggil metode native yang benar
+00:03 +29: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: AndroidScreenGuard MissingPluginException diabaikan tanpa crash
+00:03 +30: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: AndroidScreenGuard PlatformException diabaikan tanpa crash
+00:03 +31: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: AndroidScreenGuard tidak memanggil channel di luar Android
+00:03 +32: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: NoopScreenGuard jujur menyatakan tidak didukung dan tidak melakukan apa pun
+00:03 +33: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: createScreenGuard memilih AndroidScreenGuard di Android
+00:03 +34: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/screen_guard_test.dart: createScreenGuard memilih NoopScreenGuard di platform lain
+00:04 +35: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/secret_guard_test.dart: SecretGuard.scan direktori bersih dinyatakan bersih dan menghitung berkas
+00:04 +36: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/secret_guard_test.dart: SecretGuard.scan mendeteksi enam jenis rahasia tanpa membocorkan nilai utuh
+00:04 +37: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/secret_guard_test.dart: SecretGuard.scan nilai sintetis berpenanda diizinkan
+00:04 +38: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/secret_guard_test.dart: SecretGuard.scan melaporkan berkas terlarang: keystore, env, dan konfigurasi cloud
+00:04 +39: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/secret_guard_test.dart: SecretGuard.scan melewati direktori build, node_modules, dan screenshots
+00:04 +40: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.initialize vault kosong: selesai tanpa sesi dan mencatat audit info
+00:04 +41: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.initialize vault berisi sesi: token dimuat dan disamarkan
+00:04 +42: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.initialize vault gagal dibaca: error aman tanpa detail teknis
+00:04 +43: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.createDemoSession menyimpan token sintetis, memverifikasi baca ulang, dan memberi label jujur
+00:04 +44: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.createDemoSession vault perangkat memakai label Keystore/Keychain
+00:04 +45: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.createDemoSession gagal menyimpan: error dilaporkan dan tidak ada token di audit
+00:04 +46: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.createDemoSession verifikasi baca ulang gagal bila vault mengabaikan penulisan
+00:04 +47: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.createDemoSession panggilan ganda saat sibuk diabaikan
+00:04 +48: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.rotateToken tanpa sesi: rotasi dilewati dengan audit peringatan
+00:04 +49: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.rotateToken mengganti kedua token dan memperbarui vault
+00:04 +50: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.rotateToken gagal rotasi: sesi lama tetap dipakai dan error dilaporkan
+00:04 +51: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.logout menghapus token dari vault dan mengosongkan sesi
+00:04 +52: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: SessionController.logout gagal menghapus: error dilaporkan dan token tidak diklaim hilang
+00:05 +53: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_controller_test.dart: audit dibatasi 12 entri terbaru
+00:05 +54: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_tokens_test.dart: SessionTokens menyembunyikan token kecuali empat karakter terakhir
+00:05 +55: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_tokens_test.dart: SessionTokens menangani token pendek dan kosong tanpa membocorkan isi
+00:05 +56: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_tokens_test.dart: SessionTokens menghitung waktu kedaluwarsa bawaan 15 menit dan 7 hari
+00:05 +57: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_tokens_test.dart: SessionTokens accessExpiredAt di batas tepat waktu dianggap kedaluwarsa
+00:05 +58: loading C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart
+00:07 +58: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: MemorySessionVault menyimpan, membaca, dan menghapus di memori
+00:07 +59: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: SecureSessionVault memakai kontrak vault perangkat yang jujur
+00:07 +60: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: SecureSessionVault menulis kelima kunci lewat flutter_secure_storage
+00:07 +61: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: SecureSessionVault membaca kembali token dengan nilai yang sama
+00:07 +62: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: SecureSessionVault mengembalikan null bila data belum lengkap
+00:07 +63: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: SecureSessionVault mengembalikan null bila timestamp rusak
+00:07 +64: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: SecureSessionVault memakai TTL bawaan bila nilai TTL rusak atau tidak positif
+00:07 +65: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/session_vault_test.dart: SecureSessionVault clear menghapus semua kunci milik aplikasi
+00:08 +66: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: Beranda menampilkan identitas, matriks OWASP, dan label mode web
+00:10 +67: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: Sesi memakai vault memori: simpan, rotasi, logout, lalu lepas proteksi layar
+00:12 +68: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: Sesi dengan SecureSessionVault menulis ke flutter_secure_storage dan berlabel perangkat
+00:12 +69: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: Sesi menampilkan error ramah saat vault gagal dibaca dan ditulis
+00:13 +70: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: guard nonaktif di web tidak diklaim aktif pada tab Sesi
+00:13 +71: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: Log aman: muat mentah, redaksi sembilan nilai, lalu bersihkan
+00:14 +72: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: Hardening menampilkan tujuh kontrol, konfigurasi, dan keterbatasan jujur
+00:14 +73: C:/244107020067-mobile-course/15-week-15-secure-mobile-development/test/widget_test.dart: tata letak mobile 390x780 dapat digulir sampai bawah di semua tab tanpa error
+00:17 +74: All tests passed!
+
+Exit code: 0

@@ -1,0 +1,52 @@
+Cuplikan .github/workflows/ci.yml (root repo) - job verify-week15
+
+  verify-week15:
+    name: week15 - format + analyze + test + secret scan + security probe + build artifacts
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 15-week-15-secure-mobile-development
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Formatter check
+        run: dart format --output=none --set-exit-if-changed lib test tool
+
+      - name: Static analysis
+        run: flutter analyze --fatal-infos
+
+      - name: Tests with coverage
+        run: flutter test --coverage
+
+      - name: Secret scan
+        run: dart run tool/check_secrets.dart
+
+      - name: Static security probe
+        run: dart run tool/security_probe.dart
+
+      - name: Build web release
+        run: flutter build web --release --no-wasm-dry-run
+
+      - name: Build release APK with obfuscation and split symbols
+        run: flutter build apk --release --obfuscate --split-debug-info=build/symbols
+
+      - name: Upload Android artifact and symbols
+        uses: actions/upload-artifact@v4
+        with:
+          name: week15-android-builds
+          path: |
+            15-week-15-secure-mobile-development/build/app/outputs/flutter-apk/app-release.apk
+            15-week-15-secure-mobile-development/build/symbols/*.symbols
+          if-no-files-found: error
+          retention-days: 7

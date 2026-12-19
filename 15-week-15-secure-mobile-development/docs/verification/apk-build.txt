@@ -1,0 +1,22 @@
+$ flutter build apk --release --obfuscate --split-debug-info=build/symbols
+Running Gradle task 'assembleRelease'...                        
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 6768 bytes (99.6% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 844 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Warning: The generated ELF library contains unobfuscated DWARF debugging information.
+         To avoid this, use --strip to remove it.
+         To avoid this, use --strip to remove it.
+         To avoid this, use --strip to remove it.
+Running Gradle task 'assembleRelease'...                          160.9s
+- Built build\app\outputs\flutter-apk\app-release.apk (41.0MB)
+
+Durasi build   : 165.5s
+APK            : build/app/outputs/flutter-apk/app-release.apk
+Ukuran         : 43,010,111 byte (41.02 MB)
+SHA-256        : 394EECC02051D1ACBB455BE09D1D4DC7C08524C5728390F22DB62007E7C93AC0
+Berkas simbol  : 3 berkas di build/symbols (tidak ikut ke APK, tidak di-commit)
+
+Catatan: peringatan DWARF berasal dari pustaka native engine Flutter (libflutter.so);
+kode Dart aplikasi sendiri diobfuskasi dan simbol dipisah ke build/symbols.
+APK ditandatangani debug key lokal; lihat signing.txt.
+
+Exit code: 0

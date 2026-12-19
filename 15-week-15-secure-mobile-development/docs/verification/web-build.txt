@@ -1,0 +1,12 @@
+$ flutter build web --release --no-wasm-dry-run
+Compiling lib\main.dart for the Web...                          
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 844 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 6612 bytes (99.6% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+- Built build\web
+
+Durasi build : 59.1s
+Artefak      : build/web (41 berkas, 41,789,735 byte)
+Berkas utama : favicon.png (917 byte), flutter_bootstrap.js (14123 byte), index.html (2279 byte), main.dart.js (2204443 byte), manifest.json (997 byte)
+Dipakai untuk: screenshot mobile web (dokumentasi jujur mode memori sesi, bukan Keystore).
+
+Exit code: 0

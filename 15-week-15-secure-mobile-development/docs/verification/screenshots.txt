@@ -1,0 +1,35 @@
+Daftar screenshot Week 15 Amanah
+Cara ambil: node tool/screenshot_web.js screenshots/<nama>.png <langkah>
+Setiap gambar = satu proses Node + satu proses Chrome headless, browser ditutup
+di blok finally sebelum gambar berikutnya diambil. Viewport 390x780, DPR 2.
+Server web: node tool/serve_web.js build/web 8133 (dihentikan setelah selesai).
+Semua PNG di bawah diperiksa visual satu per satu (lihat README).
+
+01-beranda.png                      780x1560    254365 byte  [aplikasi]
+02-beranda-owasp.png                780x1560    160845 byte  [aplikasi]
+03-beranda-bawah.png                780x1560    180633 byte  [aplikasi]
+04-sesi.png                         780x1560    144429 byte  [aplikasi]
+05-sesi-tersimpan.png               780x1560    140465 byte  [aplikasi]
+06-sesi-bawah.png                   780x1560    161742 byte  [aplikasi]
+07-sesi-rotasi.png                  780x1560    172970 byte  [aplikasi]
+08-log-awal.png                     780x1560    156629 byte  [aplikasi]
+09-log-mentah.png                   780x1560    196038 byte  [aplikasi]
+10-log-redaksi.png                  780x1560    178897 byte  [aplikasi]
+11-log-bawah.png                    780x1560    191269 byte  [aplikasi]
+12-hardening-kontrol.png            780x1560    176862 byte  [aplikasi]
+13-hardening-bawah.png              780x1560    168980 byte  [aplikasi]
+terminal-analyze.png               2300x444      44712 byte  [terminal]
+terminal-apk-build.png             2300x1314    241246 byte  [terminal]
+terminal-artifacts.png             2300x6398   1024132 byte  [terminal]
+terminal-coverage.png              2300x1314    231915 byte  [terminal]
+terminal-device-check.png          2300x1084    152979 byte  [terminal]
+terminal-format.png                2300x398      40814 byte  [terminal]
+terminal-secrets.png               2300x672      95575 byte  [terminal]
+terminal-security-probe.png        2300x1910    387686 byte  [terminal]
+terminal-signing.png               2300x1406    281231 byte  [terminal]
+terminal-symbols.png               2300x948     156517 byte  [terminal]
+terminal-test.png                  2300x4016   1159511 byte  [terminal]
+terminal-web-build.png             2300x902     156836 byte  [terminal]
+terminal-workflow-yaml.png         2300x2596    263868 byte  [terminal]
+
+Jumlah screenshot: 26 (6,521,146 byte total)

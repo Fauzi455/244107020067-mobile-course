@@ -1,0 +1,32 @@
+Lingkungan verifikasi - Week 15 Amanah (15-week-15-secure-mobile-development)
+Waktu lokal : 2026-12-18 19:10:57
+OS          : Microsoft Windows NT 10.0.26200.0 (x64)
+Direktori   : 15-week-15-secure-mobile-development
+Git root    : branch=docs/week8-review HEAD=6ea5aaa (tidak ada commit/push untuk Week 15)
+
+[flutter --version]
+Flutter 3.50.1 - channel stable - https://github.com/flutter/flutter.git
+Framework - revision ae9b586f34 (4 weeks ago) - 2026-11-18 17:01:07 -0800
+Engine - hash 51379e6df48ea8ee7205623b90fe66491cad8df3 (revision 4d35714800) (30 days ago) - 2026-11-18 01:50:07.000Z
+Tools - Dart 3.14.0 - DevTools 2.61.0
+
+[dart --version]
+Dart SDK version: 3.14.0 (stable) (Wed Nov 4 16:28:39 2026 -0800) on "windows_x64"
+
+[node --version]
+v24.15.0
+
+[java -version]
+java version "25.0.1" 2025-10-21 LTS
+Java(TM) SE Runtime Environment (build 25.0.1+8-LTS-27)
+Java HotSpot(TM) 64-Bit Server VM (build 25.0.1+8-LTS-27, mixed mode, sharing)
+
+[Google Chrome]
+C:\Program Files (x86)\Google\Chrome\Application\chrome.exe versi 158.0.8127.108
+
+[Android SDK]
+aapt      : C:\Users\ASUS\AppData\Local\Android\sdk\build-tools\36.0.0\aapt.exe (ada=True)
+apksigner : C:\Users\ASUS\AppData\Local\Android\sdk\build-tools\36.0.0\apksigner.bat (ada=True)
+adb       : C:\Users\ASUS\AppData\Local\Android\sdk\platform-tools\adb.exe (ada=True)
+emulator  : C:\Users\ASUS\AppData\Local\Android\sdk\emulator\emulator.exe (ada=True)
+Android Asset Packaging Tool, v0.2-13193326

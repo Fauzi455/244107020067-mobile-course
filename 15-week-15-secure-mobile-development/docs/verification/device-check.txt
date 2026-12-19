@@ -1,0 +1,19 @@
+Pemeriksaan ketersediaan perangkat/emulator - Week 15
+
+$ adb devices
+List of devices attached
+
+
+$ emulator -list-avds
+(tidak ada output - daftar AVD kosong)
+
+Kesimpulan:
+- Perangkat terdeteksi adb : 0
+- AVD/emulator tersedia     : 0
+- Verifikasi dinamis berikut TIDAK dapat dijalankan di lingkungan ini:
+  * run-as id.polinema.jti.week15_secure_mobile untuk memeriksa SharedPreferences/Keystore
+  * pembuktian FLAG_SECURE pada jendela aplikasi (screenshot/recents diblokir)
+  * instalasi APK dan uji alur simpan/rotasi/logout di perangkat
+- Pengganti yang benar-benar dijalankan: unit/widget test, probe keamanan statis,
+  analisis APK release (aapt xmltree, apksigner), dan build release terobfuskasi.
+- Lihat docs/security-review.md bagian Keterbatasan untuk rencana pengujian perangkat.

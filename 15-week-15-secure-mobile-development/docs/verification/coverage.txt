@@ -1,0 +1,24 @@
+Ringkasan coverage - dihitung dari coverage/lcov.info
+Sumber: flutter test --coverage (74 pengujian lulus)
+
+100.0%    10/10   lib/app.dart
+100.0%    17/17   lib/core/app_config.dart
+ 95.2%    40/42   lib/core/log_redactor.dart
+100.0%    17/17   lib/core/safe_log.dart
+100.0%    20/20   lib/core/screen_guard.dart
+ 93.7%    74/79   lib/core/secret_guard.dart
+100.0%    10/10   lib/core/session_tokens.dart
+  0.0%     0/1    lib/data/demo_log_samples.dart
+100.0%    34/34   lib/data/secure_session_vault.dart
+100.0%     8/8    lib/data/session_vault.dart
+100.0%    22/22   lib/domain/log_console_controller.dart
+ 98.1%   104/106  lib/domain/session_controller.dart
+100.0%    45/45   lib/presentation/pages/home_shell.dart
+100.0%    24/24   lib/presentation/theme/palette.dart
+100.0%    97/97   lib/presentation/widgets/beranda_tab.dart
+100.0%   102/102  lib/presentation/widgets/common.dart
+100.0%    51/51   lib/presentation/widgets/hardening_tab.dart
+100.0%    76/76   lib/presentation/widgets/log_tab.dart
+100.0%   124/124  lib/presentation/widgets/session_tab.dart
+
+Total: 875/885 baris = 98.87%
