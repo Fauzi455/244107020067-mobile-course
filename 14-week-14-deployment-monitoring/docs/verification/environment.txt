@@ -1,0 +1,50 @@
+Lingkungan verifikasi - Week 14 Beta Pulse
+Waktu lokal : 2026-12-17 19:41:33
+OS          : Windows 10.0.26200 (x64)
+
+[flutter --version]
+Flutter 3.50.1 ΓÇó channel stable ΓÇó https://github.com/flutter/flutter.git
+Framework ΓÇó revision ae9b586f34 (4 weeks ago) ΓÇó 2026-11-18 17:01:07 -0800
+Engine ΓÇó hash 51379e6df48ea8ee7205623b90fe66491cad8df3 (revision 4d35714800) (29 days ago) ΓÇó 2026-11-18 01:50:07.000Z
+Tools ΓÇó Dart 3.14.0 ΓÇó DevTools 2.61.0
+
+[dart --version]
+Dart SDK version: 3.14.0 (stable) (Wed Nov 4 16:28:39 2026 -0800) on "windows_x64"
+
+[node --version]
+v24.15.0
+
+[java -version]
+java.exe : java version "25.0.1" 2025-10-21 LTS
+At line:1 char:939
++ ... nes.Add('[java -version]'); $lines.Add(((& java -version 2>&1 | Out-S ...
++                                              ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (java version "25.0.1" 2025-10-21 LTS:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Java(TM) SE Runtime Environment (build 25.0.1+8-LTS-27)
+Java HotSpot(TM) 64-Bit Server VM (build 25.0.1+8-LTS-27, mixed mode, sharing)
+
+[git]
+branch : docs/week8-review
+HEAD   : 6ea5aaa feat(week12): papan tugas dengan 56 unit/widget test dan dokumentasi QA
+catatan: Week 14 belum di-commit; 15 entri perubahan/untracked pada folder Week 14 dan ci.yml
+
+[Android SDK]
+Android Debug Bridge version 1.0.41
+Version 37.0.1-15733141
+Installed as C:\Users\ASUS\AppData\Local\Android\sdk\platform-tools\adb.exe
+Running on Windows 10.0.26200
+adb devices:
+List of devices attached
+AVD tersedia: (kosong)
+Perangkat fisik terhubung: tidak ada (daftar devices kosong)
+
+[Layanan eksternal]
+firebase CLI : tidak ditemukan
+gcloud CLI   : tidak ditemukan
+google-services.json (android/app) : tidak ada
+lib/firebase_options.dart : tidak ada
+android/key.properties : tidak ada
+Crashlytics/Analytics dashboard : tidak dapat diakses tanpa project Firebase
+Play Console / App Distribution : tidak dapat diakses tanpa akun dan aplikasi terdaftar

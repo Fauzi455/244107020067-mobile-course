@@ -1,0 +1,5 @@
+$ flutter analyze --fatal-infos
+Analyzing 14-week-14-deployment-monitoring...                   
+No issues found! (ran in 42.8s)
+
+Exit code: 0

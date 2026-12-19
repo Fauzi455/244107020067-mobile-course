@@ -1,0 +1,82 @@
+$ flutter test --coverage --reporter expanded
+00:00 +0: loading C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/firebase_gateway_test.dart
+00:00 +0: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/firebase_gateway_test.dart: gateway Firebase gagal dengan aman tanpa konfigurasi platform
+00:00 +1: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/firebase_gateway_test.dart: gateway Firebase gagal dengan aman tanpa konfigurasi platform
+00:00 +2: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion.parse mengabaikan spasi di awal dan akhir
+00:00 +3: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion.parse menolak format tanpa build number
+00:00 +4: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion.parse menolak format dengan karakter tambahan
+00:00 +5: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion.parse menolak versi kosong
+00:00 +6: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion turunan tag beta memakai nomor urut
+00:00 +7: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion turunan unggahan ulang hanya menaikkan build number
+00:00 +8: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion turunan perbaikan patch menaikkan patch dan build
+00:00 +9: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion kesetaraan dua objek dengan nilai sama dianggap sama
+00:00 +10: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion kesetaraan build number berbeda membuat objek berbeda
+00:00 +11: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion kesetaraan toString memakai label lengkap
+00:00 +12: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/release_version_test.dart: ReleaseVersion kesetaraan kandidat saat ini adalah 1.2.0+5
+00:00 +13: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel path menolak berkas konfigurasi sensitif
+00:00 +14: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel path menolak material signing dan kunci privat
+00:00 +15: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel path menerima berkas sumber dan dokumentasi biasa
+00:00 +16: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel path inspectPath mengembalikan satu temuan untuk path terlarang
+00:00 +17: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten mendeteksi blok private key
+00:00 +18: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten mendeteksi Google API key
+00:00 +19: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten mendeteksi GitHub token
+00:00 +20: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten mendeteksi AWS access key
+00:01 +21: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten mendeteksi kredensial hardcoded
+00:01 +22: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten teks biasa tidak menghasilkan temuan
+00:01 +23: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten inspectFile menggabungkan temuan path dan isi
+00:01 +24: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/secret_sentinel_test.dart: SecretSentinel konten inspectFile tanpa konten tetap memeriksa path
+00:01 +25: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.initialize tanpa gateway langsung memakai log lokal
+00:01 +26: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.initialize gateway sukses mengaktifkan mode Firebase
+00:01 +27: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.initialize attachErrorHandlers false tidak memasang handler gateway
+00:01 +28: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.initialize gateway mengembalikan false memakai log lokal
+00:01 +29: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.initialize gateway yang melempar exception tidak mematikan aplikasi
+00:01 +30: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.initialize initialize hanya dijalankan sekali
+00:01 +31: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.sendBetaFeedback mode lokal mencatat event dengan parameter aman
+00:01 +32: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.sendBetaFeedback screen name yang mengandung email dibuang
+00:01 +33: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.sendBetaFeedback mode Firebase mengirim event ke gateway
+00:01 +34: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.sendBetaFeedback kegagalan gateway menurunkan mode ke log lokal
+00:01 +35: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.recordTestNonFatal mode lokal mencatat error non-fatal
+00:01 +36: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.recordTestNonFatal mode Firebase mengirim error non-fatal
+00:01 +37: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController.recordTestNonFatal kegagalan gateway menurunkan mode ke log lokal
+00:01 +38: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController log dan triage handleUnhandledError menambah hitungan fatal
+00:01 +39: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController log dan triage keputusan awal menahan perluasan beta
+00:01 +40: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController log dan triage entri terbaru muncul lebih dulu
+00:01 +41: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController log dan triage clearLog mengosongkan semua entri
+00:01 +42: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_controller_test.dart: TelemetryController log dan triage notifyListeners dipanggil saat event dicatat
+00:02 +43: loading C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart
+00:03 +43: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.isForbiddenKey mengenali nama parameter sensitif tanpa peduli huruf besar
+00:04 +44: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.isForbiddenKey nama parameter aman tetap diterima
+00:04 +45: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.sanitizeParameters membuang kunci sensitif dan mempertahankan primitif aman
+00:04 +46: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.sanitizeParameters membuang nilai string yang mengandung email
+00:04 +47: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.sanitizeParameters membuang nilai string yang mengandung token
+00:04 +48: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.sanitizeParameters membuang nilai null dan tipe yang tidak dikenal
+00:04 +49: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.sanitizeParameters map kosong tetap kosong
+00:04 +50: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.redactForAi menyamarkan header Authorization
+00:04 +51: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.redactForAi menyamarkan bearer token mandiri
+00:04 +52: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.redactForAi menyamarkan alamat email
+00:04 +53: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.redactForAi menyamarkan pasangan kunci dan nilai sensitif
+00:04 +54: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.redactForAi menyamarkan token bergaya GitHub dan Firebase
+00:04 +55: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.redactForAi menyamarkan ID heksadesimal panjang
+00:04 +56: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/telemetry_sanitizer_test.dart: TelemetrySanitizer.redactForAi teks tanpa data sensitif tidak berubah
+00:04 +57: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_policy_test.dart: TriagePolicy.evaluate crash fatal menghentikan perluasan beta
+00:04 +58: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_policy_test.dart: TriagePolicy.evaluate satu crash fatal sudah cukup untuk berhenti
+00:04 +59: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_policy_test.dart: TriagePolicy.evaluate semua sinyal lengkap melanjutkan beta terbatas
+00:04 +60: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_policy_test.dart: TriagePolicy.evaluate tanpa bukti apa pun menahan perluasan
+00:04 +61: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_policy_test.dart: TriagePolicy.evaluate hanya signing produksi yang kurang tetap menahan
+00:04 +62: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_policy_test.dart: TriagePolicy.evaluate hanya dashboard yang belum terverifikasi tetap menahan
+00:04 +63: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_policy_test.dart: TriagePolicy.evaluate hanya umpan balik tester yang kurang tetap menahan
+00:05 +64: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_visuals_test.dart: triageVisual status hold memakai warna peringatan
+00:05 +65: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_visuals_test.dart: triageVisual status continueBeta memakai warna sukses
+00:05 +66: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/triage_visuals_test.dart: triageVisual status stopAndFix memakai warna bahaya
+00:06 +67: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: tab kandidat menampilkan versi dan checklist preflight
+00:08 +68: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: tab telemetri mencatat event dan error non-fatal lokal
+00:09 +69: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: tab telemetri memakai gateway Firebase saat tersedia
+00:10 +70: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: tombol bersihkan menghapus seluruh log lokal
+00:11 +71: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: triage menahan perluasan dan membuka lembar detail
+00:11 +72: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: triage berubah menjadi stop and fix setelah crash fatal
+00:12 +73: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: metrik triage mengikuti log lokal
+00:12 +74: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: perpindahan tab mempertahankan log lokal
+00:13 +75: C:/244107020067-mobile-course/14-week-14-deployment-monitoring/test/widget_test.dart: halaman triage menampilkan kartu risiko dan log AI
+00:15 +76: All tests passed!
+
+Exit code: 0

@@ -1,0 +1,15 @@
+$ python -c "validasi YAML dengan PyYAML"
+Validasi sintaks YAML workflow (PyYAML)
+Sumber: PyYAML safe_load
+- 14-week-14-deployment-monitoring\.github\workflows\flutter-ci.yml
+  status  : YAML valid
+  name    : Week 14 Flutter CI
+  trigger : push, pull_request, workflow_dispatch
+  jobs    : verify, build-android
+- .github\workflows\ci.yml
+  status  : YAML valid
+  name    : ci
+  trigger : pull_request, push, workflow_dispatch
+  jobs    : verify-week8, verify-week9, verify-week13, verify-week10, verify-week11, verify-week14
+
+Exit code: 0

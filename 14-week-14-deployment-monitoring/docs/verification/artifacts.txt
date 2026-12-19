@@ -1,0 +1,20 @@
+Ringkasan artefak release - Beta Pulse (week14_deployment)
+Sumber: pubspec.yaml version 1.2.0+5, hasil flutter build apk/appbundle --release
+Perintah: Get-Item, Get-FileHash -Algorithm SHA256, aapt dump badging
+aapt: C:\Users\ASUS\AppData\Local\Android\sdk\build-tools\36.0.0\aapt.exe
+
+[APK] build/app/outputs/flutter-apk/app-release.apk
+Ukuran : 45,912,536 byte (43.79 MB)
+SHA-256: 54CB1E3329F1AF90708CED63C8533C9B7D394A6023EA16B813344953D05649F9
+
+[AAB] build/app/outputs/bundle/release/app-release.aab
+Ukuran : 47,607,087 byte (45.40 MB)
+SHA-256: 26773C51F1A13EA30F2453E2E781AF3233ABAC89E944063FF7D89152642447D6
+
+[aapt dump badging app-release.apk]
+package: name='id.polinema.jti.week14_deployment' versionCode='5' versionName='1.2.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+application-label:'Beta Pulse'
+launchable-activity: name='id.polinema.jti.week14_deployment.MainActivity'  label='' icon=''
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86_64'

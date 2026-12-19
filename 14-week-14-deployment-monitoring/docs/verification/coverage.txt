@@ -1,0 +1,23 @@
+Ringkasan coverage - dihitung dari coverage/lcov.info
+Sumber: flutter test --coverage (76 pengujian lulus)
+
+100.0%      5/5  lib/app.dart
+ 29.4%     5/17  lib/core/firebase_telemetry_gateway.dart
+100.0%    33/33  lib/core/release_version.dart
+ 90.6%    29/32  lib/core/secret_sentinel.dart
+100.0%      6/6  lib/core/telemetry_entry.dart
+ 96.9%    31/32  lib/core/telemetry_sanitizer.dart
+ 93.8%    15/16  lib/core/triage_policy.dart
+100.0%      1/1  lib/data/release_snapshot.dart
+ 86.7%    65/75  lib/domain/telemetry_controller.dart
+100.0%    18/18  lib/presentation/pages/home_shell.dart
+ 95.8%    23/24  lib/presentation/theme/palette.dart
+100.0%  141/141  lib/presentation/widgets/candidate_tab.dart
+100.0%    23/23  lib/presentation/widgets/release_header.dart
+100.0%  165/165  lib/presentation/widgets/telemetry_tab.dart
+100.0%    75/75  lib/presentation/widgets/triage_sheet.dart
+100.0%  136/136  lib/presentation/widgets/triage_tab.dart
+100.0%      4/4  lib/presentation/widgets/triage_visuals.dart
+
+Total: 775/803 baris = 96.51%
+Berkas dengan coverage di bawah 80%: lib/core/firebase_telemetry_gateway.dart (29.4%)
