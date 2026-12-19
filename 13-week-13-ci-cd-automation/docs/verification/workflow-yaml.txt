@@ -1,0 +1,12 @@
+$ python -c "<skrip validasi YAML>"
+Validasi sintaks YAML workflow (PyYAML)
+- .\13-week-13-ci-cd-automation\.github\workflows\flutter-ci.yml
+  status : YAML valid
+  name   : Flutter CI
+  jobs   : test-and-build
+- .\.github\workflows\ci.yml
+  status : YAML valid
+  name   : ci
+  jobs   : verify-week8, verify-week9, verify-week13, verify-week10, verify-week11
+
+Exit code: 0

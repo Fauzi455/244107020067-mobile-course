@@ -1,0 +1,43 @@
+$ flutter test --coverage --reporter expanded
+00:00 +0: loading C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart
+00:00 +0: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.isForbiddenPath menolak nama berkas sensitif di folder mana pun
+00:00 +1: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.isForbiddenPath menolak ekstensi keystore dan private key
+00:00 +2: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.isForbiddenPath menerima berkas proyek biasa
+00:00 +3: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.scanText mendeteksi private key yang tertanam
+00:00 +4: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.parse membaca 1.1.0+2 menjadi komponen versi
+00:00 +5: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.parse membaca 1.1.0+2 menjadi komponen versi
+00:00 +6: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.scanText mendeteksi kemungkinan GitHub token
+00:00 +7: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.scanText mendeteksi kemungkinan AWS access key
+00:00 +8: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.parse mengabaikan spasi di awal dan akhir
+00:00 +9: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.scanText mendeteksi kredensial hardcoded dengan tanda kutip
+00:00 +10: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.parse menolak versi tanpa build number
+00:00 +11: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: SecretGuard.scanText tidak menandai pembacaan environment atau teks biasa
+00:00 +12: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.parse menolak komponen yang bukan angka
+00:00 +13: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: scanFile menggabungkan temuan path dan isi
+00:00 +14: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/secret_guard_test.dart: scanFile menggabungkan temuan path dan isi
+00:00 +15: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.bump minor menaikkan minor, mereset patch, dan menaikkan build
+00:00 +16: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.bump major menaikkan major, mereset minor/patch, dan menaikkan build
+00:00 +17: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.bump label dan deskripsi setiap jenis bump tersedia
+00:00 +18: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.isNewerThan membandingkan major lebih dulu
+00:00 +19: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: VersionInfo.isNewerThan membandingkan minor lalu patch lalu build
+00:00 +20: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/core/version_info_test.dart: kesetaraan nilai dipakai untuk membandingkan versi
+00:00 +21: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController keadaan awal siap dengan enam tahap menunggu
+00:00 +22: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController run menandai seluruh tahap lulus
+00:00 +23: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController tahap yang gagal menghentikan tahap berikutnya
+00:00 +24: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController menampilkan tahap yang sedang berjalan dan progres bertahap
+00:00 +25: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController run kedua saat masih berjalan diabaikan
+00:00 +26: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController reset tidak berlaku saat berjalan lalu mengembalikan keadaan awal
+00:00 +27: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController menghormati daftar tahap kustom dan memakainya saat reset
+00:00 +28: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/domain/pipeline_controller_test.dart: PipelineController bisa dijalankan ulang setelah gagal dan mengulang dari tahap pertama
+00:01 +29: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Pipeline menampilkan versi, status awal, dan enam tahap
+00:03 +30: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Pipeline menekan Jalankan membuat seluruh tahap lulus
+00:03 +31: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Pipeline tahap gagal ditampilkan dan tahap sesudahnya tetap menunggu
+00:04 +32: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Pipeline tombol Jalankan nonaktif selama pipeline berjalan
+00:04 +33: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Pipeline Reset mengembalikan pipeline ke keadaan siap
+00:05 +34: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Artefak menampilkan dua artefak, retensi, dan peringatan signing
+00:05 +35: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Rilis menampilkan versioning, rencana versi, dan checklist rahasia
+00:06 +36: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Rilis pemilih bump menghitung versi patch, minor, dan major
+00:06 +37: C:/244107020067-mobile-course/13-week-13-ci-cd-automation/test/presentation/home_page_test.dart: Rilis Board - tab Rilis tombol catatan rilis membuka lalu menutup bottom sheet
+00:08 +38: All tests passed!
+
+Exit code: 0

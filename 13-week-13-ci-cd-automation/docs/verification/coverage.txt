@@ -1,0 +1,18 @@
+Ringkasan coverage - dihitung dari coverage/lcov.info
+Sumber: flutter test --coverage (38 pengujian lulus)
+
+ 91.7%   33/36   lib/core/secret_guard.dart
+100.0%   46/46   lib/core/version_info.dart
+ 85.7%   12/14   lib/domain/pipeline.dart
+ 97.1%   67/69   lib/domain/pipeline_controller.dart
+100.0%   21/21   lib/app.dart
+ 96.6%   28/29   lib/presentation/pages/home_page.dart
+  0.0%    0/1    lib/presentation/theme/palette.dart
+100.0%   66/66   lib/presentation/widgets/artifacts_tab.dart
+100.0%  132/132  lib/presentation/widgets/pipeline_tab.dart
+100.0%   20/20   lib/presentation/widgets/release_header.dart
+100.0%  157/157  lib/presentation/widgets/release_tab.dart
+ 97.1%   33/34   lib/presentation/widgets/release_notes_sheet.dart
+
+Total baris dieksekusi : 615/625
+Persentase coverage    : 98.40%

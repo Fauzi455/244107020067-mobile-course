@@ -1,0 +1,18 @@
+Ringkasan artefak release - Rilis Board (week13_cicd)
+Sumber: pubspec.yaml version 1.1.0+2, hasil flutter build apk/appbundle --release
+Perintah: Get-Item, Get-FileHash -Algorithm SHA256, aapt dump badging
+
+[APK] build/app/outputs/flutter-apk/app-release.apk
+Ukuran : 44,316,429 byte (42.26 MB)
+SHA-256: 65966747207256883E4D2B50063007E57F0E034ABCEDFF53670E2BC2F24C74EE
+
+[AAB] build/app/outputs/bundle/release/app-release.aab
+Ukuran : 45,122,421 byte (43.03 MB)
+SHA-256: 386F49FBEB991CC4674F9A10293BB06B12D9E8429175C4D7D090EB378C497D9B
+
+[aapt dump badging app-release.apk]
+package: name='id.polinema.jti.week13_cicd' versionCode='2' versionName='1.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+application-label:'Rilis Board'
+launchable-activity: name='id.polinema.jti.week13_cicd.MainActivity'  label='' icon=''
